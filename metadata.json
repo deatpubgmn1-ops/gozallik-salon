@@ -1,0 +1,6 @@
+{
+  "name": "BeautyBook",
+  "description": "BeautyBook — Toshkentdagi hashamatli go'zallik saloni va onlayn yozilish platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
